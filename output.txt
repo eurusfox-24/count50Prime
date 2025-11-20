@@ -1,0 +1,5 @@
+--- Employee Salary Report ---
+Employee: Alice, Total Salary: $85,000.00
+Employee: Bob, Total Salary: $82,500.00
+Employee: Charlie, Total Salary: $40,000.00
+Employee: Diana, Total Salary: $27,000.00
